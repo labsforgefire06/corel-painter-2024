@@ -62,3 +62,4 @@ Turn on brush tracking in the preferences on day one. Without it the pen pressur
 Corel and Corel Painter are trademarks of Corel Corporation. This page is an independent write-up about Corel Painter 2024 on Windows 10 and 11 and is not affiliated with or endorsed by Corel.
 
 <!-- m:b852e0a9d8 -->
+
